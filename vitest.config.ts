@@ -1,4 +1,4 @@
-import type {} from 'vitest';
+import type {} from 'vitest/config';
 
 import { defineConfig } from 'vite';
 
